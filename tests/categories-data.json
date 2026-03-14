@@ -1,0 +1,17 @@
+[
+    {
+        "testName": "Verify Books category item count",
+        "categoryName": "Books",
+        "expectedItemCount": 6
+    },
+    {
+        "testName": "Verify Computers category",
+        "categoryName": "Computers",
+        "expectedItemCount": 0 
+    },
+    {
+        "testName": "Verify Jewelry category",
+        "categoryName": "Jewelry",
+        "expectedItemCount": -1
+    }
+]

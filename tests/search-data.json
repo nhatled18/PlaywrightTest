@@ -1,0 +1,32 @@
+[
+    {
+        "testName": "Valid search matching multiple products",
+        "keyword": "book",
+        "expectedResults": true,
+        "expectedMessage": ""
+    },
+    {
+        "testName": "Valid search matching single product",
+        "keyword": "computer",
+        "expectedResults": true,
+        "expectedMessage": ""
+    },
+    {
+        "testName": "Valid search yielding no results",
+        "keyword": "nonexistentproductxyz",
+        "expectedResults": false,
+        "expectedMessage": "No products were found that matched your criteria."
+    },
+    {
+        "testName": "Search with short keyword less than minimum length",
+        "keyword": "a",
+        "expectedResults": false,
+        "expectedMessage": "Search term minimum length is 3 characters"
+    },
+    {
+        "testName": "Search with empty keyword",
+        "keyword": "",
+        "expectedResults": false,
+        "expectedMessage": "Please enter some search keyword"
+    }
+]

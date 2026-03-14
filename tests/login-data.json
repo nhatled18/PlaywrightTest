@@ -1,0 +1,30 @@
+[
+    {
+        "testName": "Valid login",
+        "email": "testlogin_persistent1@example.com",
+        "password": "Password123!",
+        "expectedResults": true,
+        "expectedMessage": "testlogin_persistent1@example.com"
+    },
+    {
+        "testName": "Invalid login with incorrect password",
+        "email": "testlogin_persistent1@example.com",
+        "password": "WrongPassword123!",
+        "expectedResults": false,
+        "expectedMessage": "Login was unsuccessful. Please correct the errors and try again."
+    },
+    {
+        "testName": "Invalid login with wrong email format",
+        "email": "invalidemail",
+        "password": "Password123!",
+        "expectedResults": false,
+        "expectedMessage": "Please enter a valid email address."
+    },
+    {
+        "testName": "Empty fields login",
+        "email": "",
+        "password": "",
+        "expectedResults": false,
+        "expectedMessage": "Login was unsuccessful. Please correct the errors and try again."
+    }
+]

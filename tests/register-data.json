@@ -1,0 +1,35 @@
+[
+    {
+        "testName": "Valid registration",
+        "gender": "Male",
+        "firstName": "John",
+        "lastName": "Doe",
+        "email": "johndoe_test01@example.com",
+        "password": "Password123!",
+        "confirmPassword": "Password123!",
+        "expectedResults": true,
+        "expectedMessage": "Your registration completed"
+    },
+    {
+        "testName": "Registration with mismatching passwords",
+        "gender": "Female",
+        "firstName": "Jane",
+        "lastName": "Doe",
+        "email": "janedoe_test01@example.com",
+        "password": "Password123!",
+        "confirmPassword": "DifferentPassword123!",
+        "expectedResults": false,
+        "expectedMessage": "The password and confirmation password do not match."
+    },
+    {
+        "testName": "Registration with empty fields (first name)",
+        "gender": "Male",
+        "firstName": "",
+        "lastName": "Doe",
+        "email": "emptyfield_test@example.com",
+        "password": "Password123!",
+        "confirmPassword": "Password123!",
+        "expectedResults": false,
+        "expectedMessage": "First name is required."
+    }
+]

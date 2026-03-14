@@ -1,0 +1,20 @@
+[
+    {
+        "testName": "Valid email subscription",
+        "email": "testsubscribe_valid@example.com",
+        "expectedResults": true,
+        "expectedMessage": "Thank you for signing up"
+    },
+    {
+        "testName": "Invalid email format",
+        "email": "invalidemail",
+        "expectedResults": false,
+        "expectedMessage": "Enter valid email"
+    },
+    {
+        "testName": "Empty email subscription",
+        "email": "",
+        "expectedResults": false,
+        "expectedMessage": "Enter valid email"
+    }
+]

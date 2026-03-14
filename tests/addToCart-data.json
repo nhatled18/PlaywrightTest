@@ -1,0 +1,9 @@
+[
+    {
+        "testName": "Add to cart and continue shopping",
+        "category": "Computers",
+        "subcategory": "Notebooks",
+        "product": "14.1-inch Laptop",
+        "cartActions": ["Update shopping cart", "Continue shopping"]
+    }
+]
